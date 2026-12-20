@@ -1,0 +1,6 @@
+{
+  "name": "Tube Learn",
+  "description": "A modular YouTube learning platform with synced translated AI voice dubbing, chapter transcripts, live Ask Voice Q&A, quizzes, and spaced repetition.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
